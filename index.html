@@ -2,89 +2,130 @@
 <html lang="pt">
 <head>
   <meta charset="UTF-8">
-  <meta name="description" content="Descubra os melhores preços para manter o seu corpo em forma">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ginásio Renascimento</title>
+  <meta name="description" content="Ginásio Renascimento: equipamentos modernos, acompanhamento de treino e planos a partir de $10 por semana.">
+  <title>Ginásio Renascimento | Treino e planos</title>
   <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
 
-  
-  <header>
+  <a href="#conteudo" class="saltar">Saltar para o conteúdo</a>
+
+  <header class="cabecalho">
+    <img src="IMAGENS/Logo.png" alt="" width="250">
     <h1>Ginásio Renascimento</h1>
-    <img src="IMAGENS/Logo.png" alt="Logo do Ginásio Renascimento" width="250">
+
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#vantagens">Vantagens</a></li>
+        <li><a href="#precos">Preços</a></li>
+        <li><a href="#inscricao">Inscrição</a></li>
+      </ul>
+    </nav>
   </header>
 
-  
-  <section>
-    <h2>O seu corpo está acima do normal?</h2>
-    <p>Faça a sua inscrição agora e comece a sua transformação.</p>
-    <button>INSCREVER-SE</button>
-  </section>
+  <main id="conteudo">
 
-  
-  <section>
-    <h3>Transformação</h3>
-    <h3>Disciplina</h3>
-    <h3>Evolução</h3>
-  </section>
+    <section class="destaque" aria-labelledby="titulo-destaque">
+      <h2 id="titulo-destaque">Quer melhorar a sua forma física?</h2>
+      <p>Faça a sua inscrição agora e comece a sua transformação.</p>
+      <a href="#inscricao" class="botao">Inscrever-se</a>
+    </section>
 
-  
-  <section>
-    <img src="IMAGENS/Banner.jpg" alt="Treino no ginásio" width="600">
-    <p><strong>1% melhor todos os dias</strong></p>
-  </section>
+    <section class="pilares" aria-label="Os nossos pilares">
+      <ul>
+        <li>Transformação</li>
+        <li>Disciplina</li>
+        <li>Evolução</li>
+      </ul>
+    </section>
 
-  
-  <section>
-    <h2>Sobre o nosso ginásio</h2>
-    <p>
-      O seu corpo é muito importante. Fazer exercício não é apenas sobre estética,
-      mas também sobre força, disciplina e mentalidade.
-      No Ginásio Renascimento você encontrará apoio, acompanhamento e motivação
-      para alcançar os seus objetivos.
-    </p>
-  </section>
+    <figure class="banner">
+      <img src="IMAGENS/Banner.jpg" alt="Treino no ginásio" width="600">
+      <figcaption><strong>1% melhor todos os dias</strong></figcaption>
+    </figure>
 
-  
-  <section>
-    <h2>Motivos para frequentar o nosso ginásio</h2>
-    <ul>
-      <li>Equipamentos modernos</li>
-      <li>Acompanhamento de treino</li>
-      <li>Ambiente motivador</li>
-      <li>Preço acessível</li>
-    </ul>
-  </section>
+    <section id="sobre" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Sobre o nosso ginásio</h2>
+      <p>
+        O seu corpo é muito importante. Fazer exercício não é apenas uma questão de estética,
+        mas também de força, disciplina e mentalidade.
+      </p>
+      <p>
+        No Ginásio Renascimento, encontrará apoio, acompanhamento e motivação
+        para alcançar os seus objetivos.
+      </p>
+    </section>
 
+    <section id="vantagens" aria-labelledby="titulo-vantagens">
+      <h2 id="titulo-vantagens">Motivos para frequentar o nosso ginásio</h2>
+      <ul>
+        <li>Equipamentos modernos</li>
+        <li>Acompanhamento de treino</li>
+        <li>Ambiente motivador</li>
+        <li>Preço acessível</li>
+      </ul>
+    </section>
 
-  <section>
-    <h2>Faixa de Preços</h2>
-    <p>Os nossos preços são acessíveis para todos.</p>
+    <section id="precos" aria-labelledby="titulo-precos">
+      <h2 id="titulo-precos">Planos e preços</h2>
+      <p>Escolha o plano que melhor se adapta a si.</p>
 
-    <div>
-      <h3>Plano Semanal</h3>
-      <p>$10 por semana</p>
+      <div class="planos">
+        <article class="plano">
+          <h3>Plano Semanal</h3>
+          <p><strong>$10</strong> por semana</p>
+        </article>
 
-      <h3>Plano Mensal</h3>
-      <p>$35 por mês</p>
+        <article class="plano">
+          <h3>Plano Mensal</h3>
+          <p><strong>$35</strong> por mês</p>
+        </article>
 
-      <h3>Plano Anual</h3>
-      <p>$350 por ano</p>
-    </div>
-  </section>
+        <article class="plano">
+          <h3>Plano Anual</h3>
+          <p><strong>$350</strong> por ano</p>
+        </article>
+      </div>
+    </section>
 
-  <section>
-    <p>
-      Lembre-se: você não está perdido, apenas está sem orientação.
-      Nós ajudaremos você a encontrar o seu melhor.
-    </p>
-  </section>
-  
+    <section id="inscricao" aria-labelledby="titulo-inscricao">
+      <h2 id="titulo-inscricao">Inscreva-se</h2>
+      <p>
+        Lembre-se: não está perdido, apenas sem orientação.
+        Nós ajudamos a encontrar o seu melhor.
+      </p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" required>
+        </p>
+        <p>
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" autocomplete="tel" required>
+        </p>
+        <p>
+          <label for="plano">Plano</label>
+          <select id="plano" name="plano" required>
+            <option value="">Escolha um plano</option>
+            <option value="semanal">Semanal ($10)</option>
+            <option value="mensal">Mensal ($35)</option>
+            <option value="anual">Anual ($350)</option>
+          </select>
+        </p>
+        <button type="submit">Enviar inscrição</button>
+      </form>
+    </section>
+
+  </main>
+
   <footer>
-    <p>2026 - Desenvolvido por Mr Keyer</p>
+    <p>&copy; 2026 Ginásio Renascimento. Desenvolvido por Matias.</p>
   </footer>
 
 </body>
 </html>
+
